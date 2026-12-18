@@ -126,6 +126,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Data proyek untuk isi modal
   const projectData = {
+    "smoker": {
+      title: "Smoker — Real-Time Network Latency & Packet Loss Monitor",
+      description: "<p>Aplikasi pemantauan latensi, <em>jitter</em>, dan <em>packet loss</em> jaringan secara <em>real-time</em> yang dirancang ringan dan modern untuk kebutuhan operasional NOC &amp; ISP.</p><p>Menyajikan grafik kualitas link interaktif untuk deteksi dini degradasi jalur upstream maupun backbone, dilengkapi dukungan probing multi-target dan notifikasi anomali otomatis.</p>",
+      tags: ["Latency Monitor", "Packet Loss", "ICMP Probe", "Web App", "Alerting", "NOC Operations"],
+      links: [
+        { text: "Source Code", url: "https://github.com/BadRush", icon: "github" }
+      ]
+    },
+    "librenms-grapher": {
+      title: "LibreNMS Grapher — Custom Graph Builder & NOC TV Dashboard",
+      description: "<p>Plugin open-source untuk <strong>LibreNMS</strong> (<code>badrush/librenms-grapher</code>) yang menghadirkan <strong>Custom Graph Builder</strong> untuk menyusun dan mengelompokkan grafik trafik kustom langsung di dalam LibreNMS.</p><p>Dilengkapi tampilan <strong>NOC TV Traffic Dashboard</strong> yang bersih dan fokus untuk layar pemantauan ruang NOC, serta mendukung instalasi dan pembaruan otomatis via Composer / <code>lnms plugin:add</code>.</p>",
+      tags: ["LibreNMS", "PHP", "Laravel", "Composer", "NOC TV Dashboard", "Traffic Monitoring"],
+      links: [
+        { text: "Source Code", url: "https://github.com/BadRush/librenms-grapher", icon: "github" }
+      ]
+    },
     "backuper": {
       title: "Backuper — Multi-Vendor Network Config Backup",
       image: "./res/images/backuper-mockup.png",
@@ -145,12 +161,6 @@ document.addEventListener('DOMContentLoaded', () => {
       title: "NOC Centralized Monitoring Stack",
       description: "<p>Infrastruktur monitoring terpusat untuk pemantauan performa jaringan 200+ node ISP backbone secara real-time. Memadukan SNMP polling Zabbix dan LibreNMS dengan database time-series InfluxDB serta dashboard visualisasi Grafana interaktif. Mendukung analisis traffic utilization, monitoring link BGP/upstream, serta deteksi latency spike via Smokeping.</p>",
       tags: ["Zabbix", "LibreNMS", "Grafana", "InfluxDB", "Smokeping", "PRTG", "The Dude"],
-      links: []
-    },
-    "smoke-notifier": {
-      title: "Smoke Notifier — Intelligent Telegram Alerting",
-      description: "<p>Sistem notifikasi cerdas berbasis Telegram Bot API yang berfungsi memfilter, mengelompokkan, dan meneruskan alert status jaringan dari monitoring tools (Smokeping, NMS) ke grup teknis yang relevan. Dilengkapi mekanisme deduplikasi notifikasi untuk mengeliminasi alert fatigue (spam).</p>",
-      tags: ["Telegram API", "Alerting", "Python", "NOC Operations"],
       links: []
     },
     "datacenter": {
